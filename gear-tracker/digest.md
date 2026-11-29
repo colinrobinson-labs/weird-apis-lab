@@ -1,3 +1,3 @@
-# Gear deals 2026-11-28
+# Gear deals 2026-11-29
 
 Nothing new.
