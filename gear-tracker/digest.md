@@ -1,3 +1,3 @@
-# Gear deals 2026-12-01
+# Gear deals 2026-12-02
 
-- 🔥🔥🔥 Truck / van: 2019 Ford F-350 Super Duty 4X4 Super Cab · bid $0 · all-in $1,430 · Brigham City, UT · 8 days left · https://www.gsaauctions.gov/auctions/preview/384921
+- 🔥🔥🔥 Golf cart / UTV: Refrigerator,Side By Side · bid $0 · all-in $964 · Prescott, AZ · 7 days left · https://www.gsaauctions.gov/auctions/preview/385013
